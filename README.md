@@ -1,3 +1,4 @@
+
 # 施工管理プラットフォーム（SekouManage）
 
 建設現場における業務管理（資材在庫・気象情報・進捗可視化）の効率化を目的として、設計・実装からクラウド（Alibaba Cloud ECS）への本番デプロイ、運用手順書の作成まで一貫して個人開発したWebアプリケーションです。
@@ -33,3 +34,4 @@
 ## 4. 継続的なアルゴリズム勉強（Algorithm & Data Structure）
 
 * **LeetCode 継続学習**: アルゴリズムとデータ構造、SQLの論理的思考力を鍛えるため、**1315問以上を解答・1024日以上連続学習**を継続（[LeetCode Profile](https://leetcode.cn/u/duh_whowho/)）。
+
