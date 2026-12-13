@@ -17,12 +17,12 @@
 * **気象・エリア情報マップ**: AntV L7を活用したGIS地図ベースの現場気象ステータス表示
 * **勤怠・資材管理**: タイムカード打刻履歴の可視化および建材価格・在庫データの検索・管理
 
-*![フロントエンド構造](./preview_pics/frontend_structure.png)*
-*![バックエンド構造](./preview_pics/backend_structure.png)*
-*![ログイン機能](./preview_pics/page_0.png)![ログイン機能](./preview_pics/page_00.png)*
-*![システム画面](./preview_pics/page_1.png)*
-*![GISデータ可視化機能](./preview_pics/page_2.png)*
-*![CRUD機能](./preview_pics/page_3.png)*
+*<img src="./preview_pics/frontend_structure.png" alt="フロントエンド構造" width="480">*
+*<img src="./preview_pics/backend_structure.png" alt="バックエンド構造" width="480">*
+*<img src="./preview_pics/page_0.png" alt="ログイン機能" width="480"><img src="./preview_pics/page_00.png" alt="ログイン機能" width="480">*
+*<img src="./preview_pics/page_1.png" alt="システム画面" width="480">*
+*<img src="./preview_pics/page_2.png" alt="GISデータ可視化機能" width="480">*
+*<img src="./preview_pics/page_3.png" alt="CRUD機能" width="480">*
 
 ## 3. インフラ構築および障害対応（トラブルシューティング）の実績
 
